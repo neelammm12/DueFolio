@@ -1,0 +1,12 @@
+{
+  "name": "duefolio-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  }
+}
